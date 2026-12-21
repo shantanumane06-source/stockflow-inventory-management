@@ -1,0 +1,28 @@
+export default function errorHandler(err, req, res, next) {
+  let status = err.status || 500;
+  let message = err.message;
+  let errors = [];
+
+  if (err.name === 'ValidationError') {
+    status = 400;
+    message = 'Validation failed';
+    errors = Object.values(err.errors).map((e) => ({
+      field: e.path,
+      message: e.name === 'CastError' ? `${e.path} has an invalid value` : e.message,
+    }));
+  } else if (err.name === 'CastError') {
+    status = 400;
+    message = `Invalid ${err.path}`;
+  } else if (err.code === 11000) {
+    status = 409;
+    message = 'A product with this SKU already exists';
+  } else if (err.type === 'entity.parse.failed') {
+    message = 'Request body is not valid JSON';
+  }
+
+  if (status >= 500) {
+    console.error(err);
+    message = 'Something went wrong on the server';
+  }
+  res.status(status).json({ success: false, message, errors });
+}
