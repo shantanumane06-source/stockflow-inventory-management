@@ -11,6 +11,12 @@ export default function StockModal({ product, onClose, onDone }) {
   async function submit(e) {
     e.preventDefault();
     setSaving(true);
+    // Client-side warning if stock-out exceeds available quantity
+    if (form.type === 'OUT' && form.quantity > (product.quantity || 0)) {
+      setError(`Cannot stock out ${form.quantity}, only ${product.quantity || 0} available`);
+      setSaving(false);
+      return;
+    }
     try {
       await changeStock(product._id, { ...form, quantity: Number(form.quantity) });
       onDone('Stock updated');

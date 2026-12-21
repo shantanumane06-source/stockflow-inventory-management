@@ -1,5 +1,5 @@
 export default function errorHandler(err, req, res, next) {
-  let status = err.status || 500;
+  let status = err.status || err.statusCode || 500;
   let message = err.message;
   let errors = [];
 
@@ -17,6 +17,7 @@ export default function errorHandler(err, req, res, next) {
     status = 409;
     message = 'A product with this SKU already exists';
   } else if (err.type === 'entity.parse.failed') {
+    status = 400;
     message = 'Request body is not valid JSON';
   }
 
