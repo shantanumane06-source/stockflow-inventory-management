@@ -55,10 +55,16 @@ Status codes: 200, 201, 400, 404, 409 (duplicate SKU), 500.
 Import `postman/StockFlow.postman_collection.json` and run the whole collection in order.
 
 ## Screenshots
-Add screenshots of the dashboard, products, stock popup and history.
+![Dashboard](docs/dashboard.png)
+
+![Products](docs/products.png)
+
+![Add product](docs/add_product.png)
+
+![Stock history](docs/stock_history.png)
 
 ## Known limitations
 No login or roles. Quantities are whole numbers. Prices are shown in INR. No automated unit tests.
 
 ## AI development experience
-Claude (by Anthropic) generated the initial design and code. Describe what you reviewed, changed and learned, and see CODE0_USAGE.md.
+Claude (by Anthropic) generated the initial design and code. See the [Code0 development experience](docs/code0-usage.md) for five documented activities and evidence.

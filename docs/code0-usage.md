@@ -78,7 +78,7 @@ This activity improved my understanding of backend architecture, Mongoose valida
 
 ### Evidence
 
-![Activity 1 – Backend Review](docs/code0-evidence/activity-01-backend-review.png)
+![Activity 1 – Backend Review](code0-evidence/Q1.png)
 
 ---
 
@@ -147,7 +147,7 @@ This activity improved my understanding of atomic database updates, concurrency,
 
 ### Evidence
 
-![Activity 2 – Stock Management](docs/code0-evidence/activity-02-stock-concurrency.png)
+![Activity 2 – Stock Management](code0-evidence/Q2.png)
 
 ---
 
@@ -206,7 +206,7 @@ It also demonstrated the importance of evaluating AI-generated recommendations b
 
 ### Evidence
 
-![Activity 3 – Validation Review](docs/code0-evidence/activity-03-validation-review.png)
+![Activity 3 – Validation Review](code0-evidence/Q4.png)
 
 ---
 
@@ -287,7 +287,7 @@ The change provides an early validation mechanism and is designed to improve use
 
 ### Evidence
 
-![Activity 4 – Frontend Improvement](docs/code0-evidence/activity-04-frontend-fix.png)
+![Activity 4 – Frontend Improvement](code0-evidence/Q3.png)
 
 ---
 
@@ -409,7 +409,7 @@ The Git diff confirms both changes. Actual Postman response results should be re
 
 ### Evidence
 
-![Activity 5 – Error Handling](docs/code0-evidence/activity-05-error-handling.png)
+![Activity 5 – Error Handling](code0-evidence/Screenshot%202026-12-22%20010135.png)
 
 ---
 
